@@ -4,7 +4,7 @@
 
 - Issues GET request to the main URL
     - Backend generates a unique `random_id` for a new bin
-        - Make sure it checks if that `random_id` is already being used
+        - Make sure it checks if that `random_id` is already being used by an existing bin
     - Frontend displays the `random_id` (accessed from backend via API endpoint. Could save it as state and only request a new one via GET request when needed?)
 - User hits “Create” button
     - Frontend sends POST request to backend API endpoint
