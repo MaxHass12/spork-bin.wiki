@@ -10,6 +10,11 @@
 ## `GET /api/bins/:id`
 `200, {request_url: string, requests: Array<{method: string, path: string, headers: Object, body: Object, date: string, time: string}>`
 
+## `DELETE /api/bins/:id`
+`204`
+
+---
+
 ## `POST /api/bins` (POST request creates new bin)
     - /api/bins/:random_id (GET request gets bin info)
     - /api/bins/:random_id/requests (POST request creates new request for that bin)
