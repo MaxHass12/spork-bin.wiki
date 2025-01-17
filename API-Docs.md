@@ -1,7 +1,7 @@
-## `GET /api/bins` (to get a new `random_id`)
+## `GET /api/bins` 
 `200, {list_of_bins: string[]}`
 
-## `GET /api/new_bin_id`
+## `GET /api/new_bin_id` (to get a new `random_id`)
 `200, {new_bin_id: string}`
 
 ## `POST /api/bins Body: {new_bin_id: string}`
@@ -15,7 +15,9 @@
 
 ---
 
-## `POST /api/bins` (POST request creates new bin)
-    - /api/bins/:random_id (GET request gets bin info)
-    - /api/bins/:random_id/requests (POST request creates new request for that bin)
-    - /api/bins/:random_id/requests/:request_id (GET request sends details for that request)
+## `GET /api/bins/:id/requests/:request_id`
+`200, {id: number, bin_id: number, raw_request_id: number, method: string, path: string, timestamp: string, headers}`
+
+## `/api/bins/:id/requests` 
+Do we need a separate API endpoint for this? Request items info is being sent w/ the bin (see GET /api/bins/:id above). Request items are created when a POST request is sent to the bin receiving URL.
+
