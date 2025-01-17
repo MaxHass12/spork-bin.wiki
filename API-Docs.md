@@ -1,5 +1,8 @@
 ## `GET /api/bins` (to get a new `random_id`)
-`{new_random_id: string, list_of_bins: string[]}`
+`{list_of_bins: string[]}`
+
+## `GET /api/random_bin_id`
+`{random_bin_id: string}`
 
 ## `POST /api/bins` (POST request creates new bin)
     - /api/bins/:random_id (GET request gets bin info)
