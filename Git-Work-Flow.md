@@ -12,6 +12,7 @@
 - `git status` to check the status after committing
 
 # To push the work to GitHub
+- `git checkout <branch_you_want_to_push>`
 - `git push` (For the first time, git will tell you instructions how to set up)
 
 # To Work On a New Branch 
