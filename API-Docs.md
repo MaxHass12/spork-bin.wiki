@@ -8,7 +8,7 @@
 `201, {}`
 
 ## `GET /api/bins/:id`
-```javascript 200, {request_url: string, requests: Array<{method: string, path: string, headers: Object, body: Object, date: string, time: string}>```
+`200, {request_url: string, requests: Array<{method: string, path: string, headers: Object, body: Object, date: string, time: string}>`
 
 ## `DELETE /api/bins/:id`
 `204`
