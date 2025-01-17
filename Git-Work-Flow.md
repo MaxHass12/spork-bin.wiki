@@ -30,8 +30,8 @@
 1. `git clean -ndf` to see which untracked files and directory will be removed made since the last commit.
 2. `git clean -df` to remove untracked files and directory made since the last commit.
 3. `git checkout -f` to remove changes made in tracked files since the last commit.
-4. Use either of the above of both (as necessary) to move back to current working commit.
-5. If you want to move a specific commit other than the current commit, then `git reset --hard <commit_id>`. If you need this often, then you need to calm down before committing.
+- Use either of the 2 or 3 or both (as necessary) to move back to current working commit.
+- If you want to move to a specific commit other than the current commit, then `git reset --hard <commit_id>`. If you need to do this often, then you should calm down and think for a sec before committing.
 
 # To Merge your branch you `pre-main`
 - `git checkout pre-main` to move to `pre-main`
