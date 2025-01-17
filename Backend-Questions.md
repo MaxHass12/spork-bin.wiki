@@ -1,0 +1,1 @@
+1. How many characters for the bin_id? 
