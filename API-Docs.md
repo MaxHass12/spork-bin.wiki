@@ -1,2 +1,7 @@
+## `GET /api/bins` (to get a new `random_id`)
+`{new_random_id: string, list_of_bins: string[]}`
 
-# We can write our API Endpoints here
+## `POST /api/bins` (POST request creates new bin)
+    - /api/bins/:random_id (GET request gets bin info)
+    - /api/bins/:random_id/requests (POST request creates new request for that bin)
+    - /api/bins/:random_id/requests/:request_id (GET request sends details for that request)
