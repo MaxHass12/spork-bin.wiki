@@ -4,4 +4,7 @@
 - named `server.js` file `app.js` instead
   - moved API routes into a separate `routes/api.js` file
 
+### Questions
+- are we good with 7 character strings for the `random_id`? Strong opinions on how these should be created?
+
 
