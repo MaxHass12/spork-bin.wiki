@@ -1,0 +1,7 @@
+## Ping's notes on the backend
+
+### Backend structure
+- named `server.js` file `app.js` instead
+  - moved API routes into a separate `routes/api.js` file
+
+
