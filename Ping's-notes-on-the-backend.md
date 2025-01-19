@@ -7,6 +7,7 @@
 ### To-Dos
 - rename functions in routes based on imports from `./config/db` file
 - implement `binIdInUse` function based on connection to PG DB
+- refine route for GET `/api/bins/:id` based on how the DB connections and JOIN queries are set up
 
 ### Questions
 - are we good with 7 character strings for the `random_id`? Strong opinions on how these should be created? (currently using 7 char strings w/ lowercase letters and digits 0-9)
