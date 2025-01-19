@@ -1,4 +1,4 @@
----
+[Our requirements](https://3.basecamp.com/3695031/buckets/39803221/documents/8221501483)---
 
 ### What happens when a user visits https://rbaskets.in/web? (hypothetically)
 
@@ -27,6 +27,8 @@
     - Frontend deletes the bin and all of its requests from the UI
 - Questions
     - Do we need/want separate API endpoints for PG and MongoDB request data?
+
+- Our requirements (Basecamp doc): https://3.basecamp.com/3695031/buckets/39803221/documents/8221501483
 
 - What packages/libraries to use?
     - PostgreSQL: `pool`
