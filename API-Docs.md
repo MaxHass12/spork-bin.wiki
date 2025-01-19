@@ -1,5 +1,5 @@
 ## `GET /api/bins` 
-`200, {list_of_bins: string[]}`
+`200, list of bins: JSON object array ex. [{"id":1, "random_id":"abcd123"}, {"id":2, "random_id":"bcde123"}]`
 
 ## `GET /api/new_bin_id` (to get a new `random_id`)
 `200, {new_bin_id: string}`
