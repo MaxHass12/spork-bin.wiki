@@ -4,8 +4,8 @@
 ## `GET /api/new_bin_id` (to get a new `random_id`)
 `200, {new_bin_id: string}`
 
-## `POST /api/bins Body: {new_bin_id: string}`
-`201, {}`
+## `POST /api/bins Body: {newBinID: string}`
+`201, JSON object with new bin data ex. {"id": 1, "random_id":"abcd123"}`
 
 ## `GET /api/bins/:id`
 `200, {request_url: string, requests: Array<{method: string, path: string, headers: Object, body: Object, date: string, time: string}>`
