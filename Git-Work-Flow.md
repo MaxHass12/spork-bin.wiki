@@ -22,7 +22,7 @@
 - `git branch` to see all branches
 - If the branch does not exist on local machine, then `git fetch -all` to get all remote branches to local machine
 - Then `git branch -r` to see all branches
-- `git checkout <origin/existing_branch_name>`
+- `git checkout <existing_branch_name>` (without `origin/` in the front of the branch name`
 
 # Clean git mess-ups
 - Commit frequently to make sure that you can immediately go back to working state if anything gets messed up
