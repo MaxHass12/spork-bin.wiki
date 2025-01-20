@@ -51,3 +51,6 @@
 # To Merge `pre-main` to `main`
 - The `main` branch should be protected and only changeable through PR from `pre-main`
 - Generate a PR from GitHub.com
+
+# Various Tips
+- If you delete files locally and push to GitHub, the files won't be removed unless removed from tracking. To do this: `git rm <file-path>`. If that doesn't do it, you may also need to remove from the cache `git rm <file-path> --cached`
