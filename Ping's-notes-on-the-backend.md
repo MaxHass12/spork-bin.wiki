@@ -6,7 +6,7 @@
 
 ### To-Dos
 - rename functions in routes based on imports from `./config/db` file
-- implement `binIdInUse` function based on connection to PG DB
+- ~~implement `binIdInUse` function based on connection to PG DB~~
 - refine route for GET `/api/bins/:id` based on how the DB connections and JOIN queries are set up
 - check if we're adequately avoiding SQL injection
 
