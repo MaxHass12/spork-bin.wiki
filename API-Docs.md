@@ -1,11 +1,11 @@
 ## `GET /api/bins` 
-`200, list of bins: JSON object array ex. [{"id":1, "random_id":"abcd123"}, {"id":2, "random_id":"bcde123"}]`
+`200, list of bins: JSON object array ex. [{"random_id":"abcd123"}, {"random_id":"bcde123"}]`
 
 ## `GET /api/new_bin_id` (to get a new `random_id`)
 `200, {new_bin_id: string}`
 
 ## `POST /api/bins Body: {newBinID: string}`
-`201, JSON object with new bin data ex. {"id": 1, "random_id":"abcd123"}`
+`201, JSON object with new bin data ex. {"random_id":"abcd123"}`
 
 ## `GET /api/bins/:random_id`
 `200, {random_id: string, requests: Array<{method: string, path: string, headers: Object, body: Object, date: string, time: string}>`
