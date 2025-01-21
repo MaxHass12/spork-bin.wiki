@@ -2,7 +2,7 @@
 `200, list of bins: JSON object array ex. [{"random_id":"abcd123"}, {"random_id":"bcde123"}]`
 
 ## `GET /api/new_bin_id` (to get a new `random_id`)
-`200, {new_bin_id: string}`
+`200, string` (returns a 7-character random string)
 
 ## `POST /api/bins Body: {newBinID: string}`
 `201, JSON object with new bin data ex. {"random_id":"abcd123"}`
