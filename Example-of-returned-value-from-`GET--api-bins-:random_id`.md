@@ -1,3 +1,4 @@
+Example of returned value from GET /api/bins/:random_id (as of 5:45pm CT Jan 21, 2025)
 ```
 {
     "random_id": "spork45",
