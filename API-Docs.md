@@ -15,9 +15,6 @@
 
 ---
 
-## `GET /api/bins/:random_id/requests/:request_id`
-`200, {id: number, bin_id: number, raw_request_id: number, method: string, path: string, timestamp: string, headers}`
-
 ## `/api/bins/:id/requests` 
 Do we need a separate API endpoint for this? Request items info is being sent w/ the bin (see GET /api/bins/:id above). Request items are created when a POST request is sent to the bin receiving URL.
 
