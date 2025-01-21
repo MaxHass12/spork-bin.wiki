@@ -7,15 +7,15 @@
 ## `POST /api/bins Body: {newBinID: string}`
 `201, JSON object with new bin data ex. {"id": 1, "random_id":"abcd123"}`
 
-## `GET /api/bins/:id`
+## `GET /api/bins/:random_id`
 `200, {random_id: string, requests: Array<{method: string, path: string, headers: Object, body: Object, date: string, time: string}>`
 
-## `DELETE /api/bins/:id`
+## `DELETE /api/bins/:random_id`
 `204`
 
 ---
 
-## `GET /api/bins/:id/requests/:request_id`
+## `GET /api/bins/:random_id/requests/:request_id`
 `200, {id: number, bin_id: number, raw_request_id: number, method: string, path: string, timestamp: string, headers}`
 
 ## `/api/bins/:id/requests` 
