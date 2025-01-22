@@ -1,13 +1,11 @@
-### Example of returned value from GET /api/bins/:random_id (as of 5:45pm CT Jan 21, 2025)
+### Example of returned value from GET /api/bins/:random_id (as of 8:17am CT Jan 22, 2025)
 
-Notes: Backend will remove `bin_id` property from request objects
 ```
 {
     "random_id": "spork45",
     "requests": [
         {
             "id": 16,
-            "bin_id": 10,
             "method": "POST",
             "headers": {
                 "host": "a216-193-42-0-206.ngrok-free.app",
@@ -181,7 +179,6 @@ Notes: Backend will remove `bin_id` property from request objects
         },
         {
             "id": 17,
-            "bin_id": 10,
             "method": "POST",
             "headers": {
                 "host": "a216-193-42-0-206.ngrok-free.app",
@@ -387,6 +384,115 @@ Notes: Backend will remove `bin_id` property from request objects
                     "modified": [
                         "README.md"
                     ]
+                }
+            }
+        },
+        {
+            "id": 18,
+            "method": "POST",
+            "headers": {
+                "host": "fbdc-193-42-0-199.ngrok-free.app",
+                "accept": "*/*",
+                "baggage": "sentry-trace_id=78d0c9761e794eeda06b5290d84abca9,sentry-sample_rate=0.0001,sentry-sampled=false,sentry-environment=production,sentry-public_key=ecd2cbf917454e9daa40541c86d0cabf,sentry-transaction=Webhook%3A%3ADeliveryJob",
+                "user-agent": "Basecamp3 Webhook",
+                "traceparent": "00-4d54d346bd60f68753b4a372f82e377f-c3dfcd13af7e8424-00",
+                "content-type": "application/json",
+                "sentry-trace": "78d0c9761e794eeda06b5290d84abca9-1045806893304980-0",
+                "x-request-id": "27cc4e50-2da7-4ad9-80b2-588a52c1b758",
+                "content-length": "2920",
+                "accept-encoding": "gzip, deflate",
+                "x-forwarded-for": "204.62.114.248",
+                "x-forwarded-host": "fbdc-193-42-0-199.ngrok-free.app",
+                "x-forwarded-proto": "https"
+            },
+            "date": "2025-01-22T06:00:00.000Z",
+            "time": "08:00:32",
+            "body": {
+                "id": 13450197455,
+                "kind": "todo_created",
+                "details": {
+                    "notified_recipient_ids": []
+                },
+                "created_at": "2025-01-22T08:00:31.928-06:00",
+                "recording": {
+                    "id": 8243219646,
+                    "status": "active",
+                    "visible_to_clients": false,
+                    "created_at": "2025-01-22T08:00:31.912-06:00",
+                    "updated_at": "2025-01-22T08:00:31.925-06:00",
+                    "title": "testing123",
+                    "inherits_status": true,
+                    "type": "Todo",
+                    "url": "https://3.basecampapi.com/3695031/buckets/39675016/todos/8243219646.json",
+                    "app_url": "https://3.basecamp.com/3695031/buckets/39675016/todos/8243219646",
+                    "bookmark_url": "https://3.basecampapi.com/3695031/my/bookmarks/eyJfcmFpbHMiOnsibWVzc2FnZSI6IkJBaEpJaTVuYVdRNkx5OWlZek12VW1WamIzSmthVzVuTHpneU5ETXlNVGsyTkRZX1pYaHdhWEpsYzE5cGJnWTZCa1ZVIiwiZXhwIjpudWxsLCJwdXIiOiJyZWFkYWJsZSJ9fQ==--a45f1787fc2c3f9e09fdd3dfe1c95817e334c928.json",
+                    "subscription_url": "https://3.basecampapi.com/3695031/buckets/39675016/recordings/8243219646/subscription.json",
+                    "position": 1,
+                    "parent": {
+                        "id": 8243200856,
+                        "title": "spork-bin test",
+                        "type": "Todolist",
+                        "url": "https://3.basecampapi.com/3695031/buckets/39675016/todolists/8243200856.json",
+                        "app_url": "https://3.basecamp.com/3695031/buckets/39675016/todolists/8243200856"
+                    },
+                    "bucket": {
+                        "id": 39675016,
+                        "name": "2501 Ping Honzay",
+                        "type": "Project"
+                    },
+                    "creator": {
+                        "id": 45142016,
+                        "attachable_sgid": "eyJfcmFpbHMiOnsibWVzc2FnZSI6IkJBaEpJaWxuYVdRNkx5OWlZek12VUdWeWMyOXVMelExTVRReU1ERTJQMlY0Y0dseVpYTmZhVzRHT2daRlZBPT0iLCJleHAiOm51bGwsInB1ciI6ImF0dGFjaGFibGUifX0=--2c10a6f5535950a66f1d6690d3bb7b3e9e5d7200",
+                        "name": "Ping Honzay",
+                        "email_address": "phonzay1@gmail.com",
+                        "personable_type": "User",
+                        "title": "",
+                        "bio": null,
+                        "location": null,
+                        "created_at": "2023-12-14T16:26:26.339-06:00",
+                        "updated_at": "2024-11-03T15:13:27.148-06:00",
+                        "admin": false,
+                        "owner": false,
+                        "client": false,
+                        "employee": true,
+                        "time_zone": "America/Chicago",
+                        "avatar_url": "https://bc3-production-assets-cdn.basecamp-static.com/3695031/people/BAhpBADQsAI=--319bd43287f4a79895683581270eec93de546dd3/avatar?v=1",
+                        "company": {
+                            "id": 807253,
+                            "name": "Launch School"
+                        },
+                        "can_ping": true,
+                        "can_manage_projects": true,
+                        "can_manage_people": true,
+                        "can_access_timesheet": false
+                    },
+                    "content": "testing123"
+                },
+                "creator": {
+                    "id": 45142016,
+                    "attachable_sgid": "eyJfcmFpbHMiOnsibWVzc2FnZSI6IkJBaEpJaWxuYVdRNkx5OWlZek12VUdWeWMyOXVMelExTVRReU1ERTJQMlY0Y0dseVpYTmZhVzRHT2daRlZBPT0iLCJleHAiOm51bGwsInB1ciI6ImF0dGFjaGFibGUifX0=--2c10a6f5535950a66f1d6690d3bb7b3e9e5d7200",
+                    "name": "Ping Honzay",
+                    "email_address": "phonzay1@gmail.com",
+                    "personable_type": "User",
+                    "title": "",
+                    "bio": null,
+                    "location": null,
+                    "created_at": "2023-12-14T16:26:26.339-06:00",
+                    "updated_at": "2024-11-03T15:13:27.148-06:00",
+                    "admin": false,
+                    "owner": false,
+                    "client": false,
+                    "employee": true,
+                    "time_zone": "America/Chicago",
+                    "avatar_url": "https://bc3-production-assets-cdn.basecamp-static.com/3695031/people/BAhpBADQsAI=--319bd43287f4a79895683581270eec93de546dd3/avatar?v=1",
+                    "company": {
+                        "id": 807253,
+                        "name": "Launch School"
+                    },
+                    "can_ping": true,
+                    "can_manage_projects": true,
+                    "can_manage_people": true,
+                    "can_access_timesheet": false
                 }
             }
         }
