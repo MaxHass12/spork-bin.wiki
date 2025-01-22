@@ -8,7 +8,7 @@
 `201, JSON object with new bin data ex. {"random_id":"abcd123"}`
 
 ## `GET /api/bins/:random_id`
-`200, {random_id: string, requests: Array<{method: string, path: string, headers: Object, body: Object, date: string, time: string}>`
+`200, {random_id: string, requests: Array<{id: number, method: string, headers: Object, body: Object, date: string, time: string}>`
 
 ## `DELETE /api/bins/:random_id`
 `204`
